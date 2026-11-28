@@ -1,0 +1,4 @@
+\begin{MintedVerbatim}[commandchars=\\\{\},codes={\catcode`\$=3\catcode`\^=7\catcode`\_=8\relax}]
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{RDatasets}
+\PYG{n}{iris}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{dataset}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}datasets\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}iris\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}
