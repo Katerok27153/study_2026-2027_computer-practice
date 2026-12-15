@@ -1,0 +1,174 @@
+---
+# Preamble
+
+## Author
+author:
+  name: Верниковская Екатерина Андреевна
+  degrees: DSc
+  email: 11322361366@pfur.ru
+  affiliation:
+    - name: Российский университет дружбы народов
+      country: Российская Федерация
+      postal-code: 117198
+      city: Москва
+      address: ул. Миклухо-Маклая, д. 6
+
+## Title
+title: Отчёт по лабораторной работе №8
+subtitle: Компьютерный практикум по статистическому анализу данных
+license: CC BY
+date: 2026-12-15
+
+## Generic options
+lang: ru-RU
+crossref:
+  lof-title: Список иллюстраций
+  lot-title: Список таблиц
+  lol-title: Листинги
+
+## Fonts 
+mainfont: PT Serif 
+romanfont: PT Serif 
+sansfont: PT Sans 
+monofont: PT Mono 
+mainfontoptions: Ligatures=TeX 
+romanfontoptions: Ligatures=TeX 
+sansfontoptions: Ligatures=TeX,Scale=MatchLowercase 
+monofontoptions: Scale=MatchLowercase,Scale=0.9
+
+## Formats
+format:
+### Pdf output format
+  beamer:
+    toc: true
+    toc-title: Содержание
+    number-sections: true
+    colorlinks: false
+    toc-depth: 2
+    slide_level: 2
+    aspectratio: 169
+    section-titles: true
+    theme: metropolis
+    themeoptions: progressbar=frametitle,sectionpage=progressbar,numbering=fraction
+    pdf-engine: xelatex
+    fontenc: T2A
+#### Language
+    babel-lang: russian
+    babel-otherlangs: english
+
+### Html output
+  revealjs:
+    transition: slide
+    margin: 0.2
+    smaller: false
+    output-ext: html
+    theme: beige
+    logo: _resources/image/logo_rudn.png
+---
+
+# Вводная часть
+
+## Цель работы
+
+Основная цель работы - освоить пакеты Julia для решения задач оптимизации
+
+## Задание
+
+1. Используя Jupyter Lab, повторить примеры приведённые в тексте лабораторной работы
+2. Выполнить задания для самостоятельной работы
+
+# Выполнение лабораторной работы
+
+## Линейное программирование
+
+![Пример линейного программирования (1)](image/лаба8_1.png){#fig-001 width=70%}
+
+## Линейное программирование
+
+![Пример линейного программирования (2)](image/лаба8_2.png){#fig-002 width=40%}
+
+## Векторизованные ограничения и целевая функция оптимизации
+
+![Пример векторизованных ограничений и целевой функции оптимизации](image/лаба8_3.png){#fig-003 width=40%}
+
+## Оптимизация рациона питания
+
+![Пример оптимизации рациона питания (1)](image/лаба8_4.png){#fig-004 width=70%}
+
+## Оптимизация рациона питания
+
+![Пример оптимизации рациона питания (2)](image/лаба8_5.png){#fig-005 width=70%}
+
+## Оптимизация рациона питания
+
+![Пример оптимизации рациона питания (3)](image/лаба8_6.png){#fig-006 width=70%}
+
+## Оптимизация рациона питания
+
+![Пример оптимизации рациона питания (4)](image/лаба8_7.png){#fig-007 width=70%}
+
+## Путешествие по миру
+
+![Пример задачи "путешествие по миру" (1)](image/лаба8_8.png){#fig-008 width=55%}
+
+## Путешествие по миру
+
+![Пример задачи "путешествие по миру" (2)](image/лаба8_9.png){#fig-009 width=70%}
+
+## Портфельные инвестиции
+
+![Пример задачи "портфельные инвестиции" (1)](image/лаба8_10.png){#fig-010 width=40%}
+
+## Портфельные инвестиции
+
+![Пример задачи "портфельные инвестиции" (2)](image/лаба8_11.png){#fig-011 width=50%}
+
+## Портфельные инвестиции
+
+![Пример задачи "портфельные инвестиции" (3)](image/лаба8_12.png){#fig-012 width=45%}
+
+## Восстановление изображения
+
+![Пример восстановления изображения (1)](image/лаба8_13.png){#fig-013 width=45%}
+
+## Восстановление изображения
+
+![Пример восстановления изображения (2)](image/лаба8_14.png){#fig-014 width=40%}
+
+## Задания для самостоятельного выполнения
+
+![Задание №1](image/лаба8_15.png){#fig-015 width=60%}
+
+## Задания для самостоятельного выполнения
+
+![Задание №2](image/лаба8_16.png){#fig-016 width=50%}
+
+## Задания для самостоятельного выполнения
+
+![Задание №3 (1)](image/лаба8_17.png){#fig-017 width=70%}
+
+## Задания для самостоятельного выполнения
+
+![Задание №3 (2)](image/лаба8_18.png){#fig-018 width=55%}
+
+## Задания для самостоятельного выполнения
+
+![Задание №4 (1)](image/лаба8_19.png){#fig-019 width=45%}
+
+## Задания для самостоятельного выполнения
+
+![Задание №4 (2)](image/лаба8_20.png){#fig-020 width=70%}
+
+## Задания для самостоятельного выполнения
+
+![Задание №5](image/лаба8_21.png){#fig-021 width=45%}
+
+# Подведение итогов
+
+## Выводы
+
+В ходе выполнения лабораторной работы №8 мы освоили пакеты Julia для решения задач оптимизации
+
+## Список литературы
+
+1. [Лаборатораня работа №8](https://esystem.rudn.ru/pluginfile.php/3319675/mod_resource/content/2/008-lab_optimization.pdf)
